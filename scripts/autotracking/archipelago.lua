@@ -207,7 +207,7 @@ function onClear(slotData)
     if sd_options['ap_loc_categories']:find("MIS") ~= nil then Tracker:FindObjectForCode("setting_misc_shuffle").Active = true end                 --MIS = Misc Drops
     if sd_options['ap_loc_categories']:find("CFI") ~= nil then Tracker:FindObjectForCode("setting_corpse_filler_shuffle").Active = true end        --CFI = Corpse Filler Item
     if sd_options['ap_loc_categories']:find("CUI") ~= nil then Tracker:FindObjectForCode("setting_corpse_useful_shuffle").Active = true end        --CUI = Corpse Useful Item
-    if sd_options['ap_loc_categories']:find("CFI") ~= nil then Tracker:FindObjectForCode("setting_corpse_ring_shuffle").Active = true end          --CRI = Corpse Ring Item
+    if sd_options['ap_loc_categories']:find("CRI") ~= nil then Tracker:FindObjectForCode("setting_corpse_ring_shuffle").Active = true end          --CRI = Corpse Ring Item
    
     --print("Slotdata: ") --debug
     --print(dump(slotData)) --debug

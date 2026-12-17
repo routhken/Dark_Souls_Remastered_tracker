@@ -1,6 +1,13 @@
 {
     "versions": [
         {
+            "package_version": "1.4.4",
+            "download_url": "https://github.com/routhken/Dark_Souls_Remastered_tracker/releases/download/v1.4.4/Dark_Souls_Remastered_aptracker.zip",
+            "sha256": "a18f6b6002ad038c06b5d7a77b44eed452e35239a26336ee64f6841e88ad3008",
+            "changelog": [
+                " - Fixed Corpse Ring Shuffle looking at the Corpse Filler Shuffle setting"
+            ]
+        },{
             "package_version": "1.4.3",
             "download_url": "https://github.com/routhken/Dark_Souls_Remastered_tracker/releases/download/v1.4.3/Dark_Souls_Remastered_aptracker.zip",
             "sha256": "b6e3855d9a8c798e15e239e97f575b4233f022ced089f08c10c08e0020afa27c",
